@@ -1,90 +1,147 @@
-## Hi, I'm Kim Lee 👋
+# Hi, I'm Kim Lee 👋
 
-### Front-End Developer | Technology Management Graduate | Healthcare Technology Professional
+### Healthcare Data Analyst | Front-End Developer | Technology Management Graduate
 
-I'm a Technology Management graduate with a background in healthcare technology, technical support, project coordination, and software implementations. I enjoy building clean, user-friendly applications while continuously expanding my front-end development skills.
+I'm a Technology Management graduate with a background in healthcare technology, project coordination, and business process improvement. After spending more than 20 years in healthcare and five years supporting healthcare technology, I've developed a passion for using both data analytics and software development to solve real-world problems.
 
-I'm currently focused on React, JavaScript, and modern web development while creating portfolio projects that solve real-world problems.
+I enjoy transforming complex data into meaningful insights and building intuitive applications that make information easier to understand and use. Whether I'm analyzing datasets with SQL, creating dashboards in Power BI, or developing responsive React applications, my goal is to build solutions that improve workflows, support better decision-making, and create a better user experience.
+
+I'm continually expanding my skills in SQL, Excel, Power BI, Python, React, and modern JavaScript while building projects that combine analytics, visualization, and front-end development.
 
 ---
 
-## 🛠️ Technologies & Tools
+# 🛠️ Skills & Technologies
 
-### Front-End
+## 📊 Data Analytics
+
+- SQL
+- Microsoft Excel
+- Pivot Tables
+- XLOOKUP
+- Data Cleaning
+- Data Validation
+- Data Analysis
+- Business Reporting
+- Dashboard Development
+- Power BI (PL-300 Coursework)
+- Root Cause Analysis
+- Workflow Analysis
+
+## 💻 Front-End Development
+
 - HTML5
 - CSS3
 - JavaScript (ES6+)
 - React
 - Vite
+- Responsive Web Design
+- Component Architecture
+- State Management
 
-### Programming
-- SQL
+## 👨‍💻 Programming
+
 - Python
 - Java
+- SQL
+- JavaScript
 
-### Tools
+## 🔧 Development Tools
+
 - Git
 - GitHub
 - Visual Studio Code
+- SQL Server
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 📋 LifeFlow
-A React productivity dashboard designed to practice reusable components, state management, responsive layouts, and modern JavaScript development.
+## 📋 LifeFlow Dashboard
 
-**Tech:** React • JavaScript • CSS • Vite
+A React productivity dashboard designed to strengthen front-end development skills while exploring reusable components, state management, responsive layouts, and dashboard-style user interfaces.
 
----
-
-### 🎁 BasketfulOfJoy
-Responsive landing page for a custom gift basket business.
-
-**Tech:** HTML • CSS
+**Technologies**
+React • JavaScript • CSS • Vite
 
 ---
 
-### 📊 Healthcare Patient Demographics Analysis
-SQL Server project analyzing healthcare patient demographics to generate business insights through data analysis and reporting.
+## 📊 Healthcare Patient Demographics Analysis
 
-**Tech:** SQL Server • T-SQL
+SQL Server project analyzing healthcare patient demographics to identify trends, validate data, and generate business insights through reporting and data analysis.
 
----
-
-### 🎬 Movie Rental Application
-Java and SQL application demonstrating object-oriented programming concepts and database integration.
-
-**Tech:** Java • SQL
+**Technologies**
+SQL Server • T-SQL • Data Analysis
 
 ---
 
-## 🌱 Currently Learning
+## 📈 Google Data Analytics Capstone
 
-- React
-- Component Architecture
-- State Management
+Completed Google's end-to-end analytics process using real-world datasets, including data cleaning, analysis, visualization, and actionable recommendations.
+
+**Skills**
+SQL • Excel • Data Cleaning • Data Visualization
+
+---
+
+## 🎁 BasketfulOfJoy
+
+Responsive website created for a custom gift basket business with a focus on clean design, branding, and user experience.
+
+**Technologies**
+HTML • CSS
+
+---
+
+## 🎬 Movie Rental Application
+
+Java and SQL application demonstrating object-oriented programming concepts, relational database design, and SQL integration.
+
+**Technologies**
+Java • SQL
+
+---
+
+# 🌱 Currently Learning
+
+### Data Analytics
+
+- Microsoft Power BI (PL-300)
+- Python for Data Analytics
+- Dashboard Design
+- Data Visualization
+- Business Intelligence
+
+### Front-End Development
+
+- Advanced React
 - Modern JavaScript
-- Responsive Web Design
-- Git Workflow
+- API Integration
+- UI/UX Best Practices
+- Front-End Architecture
 
 ---
 
-## 🎯 Career Goal
+# 🎯 Career Interests
 
-Seeking opportunities as a:
+I'm seeking opportunities where I can combine technology, analytics, and problem solving, including roles such as:
 
+- Healthcare Data Analyst
+- Data Analyst
+- Business Analyst
 - Front-End Developer
 - Junior React Developer
-- Web Developer
-- Software Support Engineer
-- Technical Support Engineer
+
+I'm especially interested in building data-driven applications, dashboards, and business solutions that improve workflows, support better decisions, and create intuitive user experiences.
 
 ---
 
-## 📫 Connect With Me
+# 📫 Let's Connect
 
-📧 Email: KimDLee01@outlook.com
-💼 LinkedIn: https://www.linkedin.com/in/kimberlylee2020/
-🌐 Portfolio: (Coming Soon)
+📧 **Email**  
+KimDLee01@outlook.com
 
+💼 **LinkedIn**  
+https://www.linkedin.com/in/kimberlylee2020/
+
+🌐 **Portfolio**  
+Coming Soon
