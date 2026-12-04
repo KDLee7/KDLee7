@@ -24,12 +24,6 @@ A responsive resume site I built with HTML, CSS, and JavaScript and deployed wit
 
 [View the live site](https://kdlee7.github.io/interactive-resume/) · [View the source code](https://github.com/kdlee7/interactive-resume)
 
-### LifeFlow Dashboard
-
-A React productivity dashboard I built to practice organizing a user interface into reusable components, managing state, and adapting the layout to different screen sizes.
-
-**Built with** React, JavaScript, CSS, and Vite
-
 ### BasketfulOfJoy
 
 A responsive website for a custom gift basket business. I used HTML and CSS to build the page layouts and present the business’s offerings across screen sizes.
